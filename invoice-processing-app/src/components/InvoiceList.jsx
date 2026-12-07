@@ -3,7 +3,7 @@ import "../App.css";
 import InvoiceExtract from "./InvoiceExtract";
 import InvoiceDetails from "./InvoiceDetails";
 
-const API_URL = "http://localhost:3000";
+const API_URL = "https://invoice-processing-tool-8nre.onrender.com";
 
 function InvoiceList() {
   const [invoices, setInvoices] = useState([]);
