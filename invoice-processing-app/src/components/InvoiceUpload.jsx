@@ -19,7 +19,7 @@ function InvoiceUpload() {
 
     try {
       const response = await fetch(
-        "http://localhost:3000/api/invoices/upload",
+        "https://invoice-processing-tool-8nre.onrender.com/api/invoices/upload",
         {
           method: "POST",
           body: formData,
