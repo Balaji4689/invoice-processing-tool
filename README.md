@@ -76,7 +76,8 @@ so the clerk needs to verify the fields before marking an invoice as reviewed.
 **How I used AI tools**
 
 -I used AI assistants as development support. I asked for help understanding implementation options, troubleshooting errors, reviewing and improving code, 
-and adding features such as invoice confirmation and deletion.
+and adding features such as invoice confirmation and deletion.a
+
 -I tested the suggested changes in my project and adapted them to fit my existing code. I am responsible for the submitted code and for checking that 
 the application behaves as expected. AI assistance was used during development; the current invoice extraction itself uses PDF text extraction and parsing logic, not an AI model.
 
