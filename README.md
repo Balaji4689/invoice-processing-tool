@@ -72,9 +72,6 @@ I compared extracted values with the original invoice and checked that edited va
 so the clerk needs to verify the fields before marking an invoice as reviewed.
 
 
-**Verification log**
-I will record at least five test invoices, including messy examples, and document the actual results below.
-
 
 **How I used AI tools**
 
